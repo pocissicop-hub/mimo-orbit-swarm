@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MiMo Orbit Swarm</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top left, #4f46e5 0, transparent 30%), radial-gradient(circle at bottom right, #06b6d4 0, transparent 28%), #080a12; color: #f8fafc; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 56px 24px; }
+    .badge { display:inline-flex; gap:8px; align-items:center; border:1px solid #334155; padding:8px 12px; border-radius:999px; color:#bae6fd; background:rgba(15,23,42,.6); }
+    h1 { font-size: clamp(42px, 8vw, 88px); line-height:.9; margin:24px 0; letter-spacing:-.07em; }
+    .grad { background: linear-gradient(90deg,#a78bfa,#22d3ee,#86efac); -webkit-background-clip:text; color:transparent; }
+    .sub { max-width: 760px; color:#cbd5e1; font-size:20px; line-height:1.6; }
+    .grid { display:grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap:14px; margin-top:38px; }
+    .card { background:rgba(15,23,42,.72); border:1px solid rgba(148,163,184,.22); border-radius:24px; padding:20px; box-shadow:0 20px 80px rgba(0,0,0,.25); }
+    .agent { min-height: 150px; }
+    .agent h3 { margin:0 0 10px; color:#e0f2fe; }
+    .agent p { margin:0; color:#94a3b8; line-height:1.5; font-size:14px; }
+    .panel { display:grid; grid-template-columns: 1.2fr .8fr; gap:18px; margin-top:18px; }
+    .metric { font-size:36px; font-weight:800; }
+    .label { color:#94a3b8; }
+    code { color:#86efac; }
+    @media (max-width: 900px) { .grid, .panel { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badge">🚀 Xiaomi MiMo Orbit Builder Project</div>
+    <h1>MiMo <span class="grad">Orbit Swarm</span></h1>
+    <p class="sub">A prototype multi-agent lab for testing MiMo models on real builder workflows: repository inspection, debugging, deployment planning, API integration, and autonomous task orchestration.</p>
+
+    <section class="grid">
+      <div class="card agent"><h3>Planner</h3><p>Turns messy goals into milestones, assumptions, and verification paths.</p></div>
+      <div class="card agent"><h3>Coder</h3><p>Drafts scripts, integration plans, and implementation patches.</p></div>
+      <div class="card agent"><h3>Debugger</h3><p>Reads logs, ranks root causes, and creates reproduction steps.</p></div>
+      <div class="card agent"><h3>DevOps</h3><p>Evaluates VPS sizing, deployment risks, TLS, backups, and operations.</p></div>
+      <div class="card agent"><h3>Reviewer</h3><p>Scores output quality, safety, completeness, and actionability.</p></div>
+    </section>
+
+    <section class="panel">
+      <div class="card">
+        <h2>Grant Use Case</h2>
+        <p class="sub">Use MiMo credits to evaluate model reliability for coding-agent workloads and publish reusable prompts, examples, and benchmark notes.</p>
+        <p><code>python -m src.orbit_swarm.run_demo --task "Inspect zcash/lightwalletd"</code></p>
+      </div>
+      <div class="card">
+        <div class="metric">5 agents</div>
+        <div class="label">Planner · Coder · Debugger · DevOps · Reviewer</div>
+        <br />
+        <div class="metric">100T ready</div>
+        <div class="label">Built for Xiaomi MiMo Orbit application proof</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
